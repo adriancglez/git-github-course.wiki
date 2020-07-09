@@ -1,1 +1,2 @@
-Bienvenidos a la wiki del curso de Git GitHub
+# Git - GitHub
+Bienvenidos a la wiki del curso de Git-GitHub
